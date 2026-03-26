@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for NokiBounce App">
+    <title>Privacy Policy - NokiBounce</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: radial-gradient(circle at top right, #252540, #131320);
+            background-attachment: fixed;
+            color: #d1d1e0;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+            padding: 50px 60px;
+            max-width: 850px;
+            width: 100%;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+            animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 2.8rem;
+            margin: 0 0 10px 0;
+            background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .subtitle {
+            color: #8c8cba;
+            font-size: 1.1rem;
+            font-weight: 300;
+        }
+
+        h2 {
+            color: #ffffff;
+            font-size: 1.5rem;
+            margin-top: 45px;
+            margin-bottom: 15px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 24px;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            border-radius: 4px;
+            margin-right: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .container:hover h2::before {
+            transform: scaleY(1.2);
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+            color: #b3b3cc;
+        }
+
+        a {
+            color: #4facfe;
+            text-decoration: none;
+            font-weight: 600;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        a::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #00f2fe;
+            transform-origin: bottom right;
+            transition: transform 0.3s ease-out;
+        }
+
+        a:hover {
+            color: #00f2fe;
+        }
+
+        a:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 20px;
+            margin-bottom: 25px;
+        }
+
+        li {
+            position: relative;
+            margin-bottom: 12px;
+            color: #b3b3cc;
+            font-size: 1.05rem;
+        }
+
+        li::before {
+            content: '▹';
+            color: #4facfe;
+            position: absolute;
+            left: -20px;
+            top: 2px;
+            font-size: 1.2rem;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, rgba(79, 172, 254, 0.1) 0%, rgba(0, 242, 254, 0.05) 100%);
+            border: 1px solid rgba(79, 172, 254, 0.2);
+            padding: 30px;
+            border-radius: 16px;
+            margin-top: 50px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .contact-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 242, 254, 0.15);
+        }
+
+        .contact-box h3 {
+            color: #fff;
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+
+        .contact-box p {
+            margin-bottom: 0;
+            color: #e0e0e0;
+        }
+
+        .footer {
+            margin-top: 60px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #6c6c8a;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 30px;
+            }
+
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            h2 {
+                font-size: 1.3rem;
+            }
+
+            p,
+            li {
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 20px 10px;
+            }
+
+            .container {
+                padding: 30px 20px;
+                border-radius: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Privacy Policy</h1>
+            <div class="subtitle">Effective Date: March 27, 2026</div>
+        </header>
+
+        <p>Welcome to <strong>NokiBounce</strong>. We respect your privacy and are committed to protecting any personal
+            information that you may provide us while using our application. This Privacy Policy details our approach to
+            information collection and usage.</p>
+
+        <h2>1. Information Collection and Use</h2>
+        <p>For a better experience while using our Service, we may require you to provide us with certain personally
+            identifiable information. The information that we request will be retained by us and used as described in
+            this privacy policy.</p>
+        <p>The app does use third-party services that may collect information used to identify you, such as Google Play
+            Services or AdMob (if applicable). These services are governed by their respective privacy policies.</p>
+
+        <h2>2. Log Data</h2>
+        <p>We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and
+            information (through third-party products) on your phone called Log Data. This Log Data may include
+            information such as your device Internet Protocol ("IP") address, device name, operating system version, the
+            configuration of the app when utilizing our Service, the time and date of your use of the Service, and other
+            statistics.</p>
+
+        <h2>3. Security</h2>
+        <p>We value your trust in providing us your Personal Information, thus we are striving to use commercially
+            acceptable means of protecting it. But remember that no method of transmission over the internet, or method
+            of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.</p>
+
+        <h2>4. Links to Other Sites</h2>
+        <p>This Service may contain links to other sites. If you click on a third-party link, you will be directed to
+            that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to
+            review the Privacy Policy of these websites. We have no control over and assume no responsibility for the
+            content, privacy policies, or practices of any third-party sites or services.</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable
+            information from children under 13 years of age. In the case we discover that a child under 13 has provided
+            us with personal information, we immediately delete this from our servers. If you are a parent or guardian
+            and you are aware that your child has provided us with personal information, please contact us so that we
+            will be able to do necessary actions.</p>
+
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically
+            for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. Revisions
+            to this policy are effective immediately after they are posted on this page.</p>
+
+        <div class="contact-box">
+            <h3>Questions or Concerns?</h3>
+            <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to reach out. We are
+                always here to help.</p>
+            <p style="margin-top: 15px;">Email us at: <a
+                    href="mailto:contactuniocean@gmail.com">contactuniocean@gmail.com</a></p>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 NokiBounce. All rights reserved.
+        </div>
+    </div>
+
+</body>
+
+</html>
